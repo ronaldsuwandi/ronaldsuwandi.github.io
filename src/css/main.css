@@ -255,6 +255,16 @@ a {
   li {
     line-height: 1.5;
   }
+
+  .back {
+    margin-top: 2.5rem;
+  }
+
+  .photo {
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+  }
 }
 
 .contact {

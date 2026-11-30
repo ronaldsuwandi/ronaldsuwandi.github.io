@@ -1,13 +1,12 @@
 ---
 layout: base.njk
-#permalink: /uses
-permalink: false
 title: Uses
 ---
 
 <section class="uses">
     <h2>{{ uses.title }}</h2>
-    {% if uses.intro %}<p>{{ uses.intro }}</p>{% endif %}
+    {% if uses.intro %}<p>{{ uses.intro | safe }}</p>{% endif %}
+    {% if uses.image %}<img class="photo" src="{{ uses.image }}" alt="{{ uses.image_alt }}" loading="lazy">{% endif %}
     {% for section in uses.sections %}
     <h3>{{ section.name }}</h3>
     <ul>
@@ -19,5 +18,5 @@ title: Uses
         {% endfor %}
     </ul>
     {% endfor %}
-    <p><a href="/">← back</a></p>
+    <p class="back"><a href="/">← back</a></p>
 </section>
