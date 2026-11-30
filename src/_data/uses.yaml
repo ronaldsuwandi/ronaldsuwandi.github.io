@@ -94,7 +94,7 @@ sections:
         note: "dotfiles"
         link: "/dotfiles"
       - name: "mise"
-        note: "Go, Java, Node, Python, Rust, Bun, plus macOS defaults bootstrap"
+        note: "Go, Java, Node, Python, Rust, plus macOS defaults bootstrap"
         link: "https://mise.jdx.dev"
       - name: "Colima + Docker CLI"
         note: "Colima as the container runtime, docker and docker compose CLIs on top, no Docker Desktop"
