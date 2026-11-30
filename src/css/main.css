@@ -204,10 +204,13 @@ a {
 .featured {
   .cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+    grid-template-columns: 1fr;
     gap: 1rem;
     max-width: 48rem;
     margin: 0 auto;
+    @media (min-width: 30em) {
+      grid-template-columns: repeat(2, 1fr);
+    }
   }
 
   .card {

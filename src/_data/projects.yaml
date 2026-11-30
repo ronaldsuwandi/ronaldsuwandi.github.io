@@ -1,7 +1,24 @@
 title: "— Personal projects —"
 list:
-  - icon: "/img/works/chessnotate.svg"
+  - icon: "/img/works/quadfix.svg"
     featured: 1
+    featuredTitle: "QuadFix"
+    tagline: "Photos extension that straightens skewed photos of artwork and documents"
+    iconText: "QuadFix"
+    title: "QuadFix"
+    subtitle: "quadfix.ronaldsuwandi.com"
+    link: "https://quadfix.ronaldsuwandi.com"
+    location: "Singapore"
+    period: "November 2026 – Present"
+    description: >
+      A Photos editing extension that straightens photos of drawings, paintings and documents taken at an angle.
+      Detects the page edges on-device and places the corners automatically. Corners can be fine-tuned with a
+      drag magnifier, zoom and arrow-key nudging, and the photo is saved straightened and cropped at full
+      resolution. Optional lighting balance evens out shadows so pages look scanned. Edits are non-destructive:
+      corners and lighting are saved with the photo, sync across devices via iCloud Photos, and can be readjusted
+      or reverted anytime. No account, no tracking. Available on iPhone, iPad and Mac via the App Store
+  - icon: "/img/works/chessnotate.svg"
+    featured: 2
     featuredTitle: "ChessNotate"
     tagline: "iOS app for capturing chess games as valid PGN, with Stockfish-powered move evaluation"
     iconText: "ChessNotate"
@@ -19,7 +36,7 @@ list:
       iOS App Store and web
     # challenge: very hard
   - icon: "/img/works/ohyah.svg"
-    featured: 2
+    featured: 3
     featuredTitle: "Oh Yah!"
     tagline: "A mobile app to help parents guide children ages 5-12 through structured daily routines"
     iconText: "Oh Yah! - Daily Routine Management for Kids"
@@ -48,7 +65,7 @@ list:
       output quality. Tested GPT-4o and GPT-4o-mini, with GPT-4o performing better but still unreliable. Completed
       as a proof-of-concept with no plans for further development
   - icon: "/img/works/chessterm.svg"
-    featured: 3
+    featured: 4
     featuredTitle: "chessterm"
     tagline: "Terminal-based chess engine built from scratch in Rust using bitboards"
     iconText: "chessterm"
