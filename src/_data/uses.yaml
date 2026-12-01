@@ -165,10 +165,15 @@ sections:
         link: "https://ankiweb.net/shared/info/2018406030"
       - name: "Review Heatmap"
         link: "https://ankiweb.net/shared/info/1771074083"
-  - name: "Coffee gear"
+  - name: "Coffee"
     items:
       - name: "Hario V60"
+      - name: "Hario V60 Mugen"
+      - name: "Clever Dripper"
       - name: "1Zpresso K-Pro Hand Grinder"
+      - name: "KaffeBox"
+        link: "https://www.kaffebox.no/"
+        note: "monthly coffee subscription that rotates between roasters across Europe (I get Nordic light roast only). Top-notch beans at a reasonable price. Referral code for 50 NOK off the first month: REFANFTDS58ZC"
   - name: "Chess"
     items:
       - name: "HIARCS Chess Explorer Pro"
